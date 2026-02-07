@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comic: Forever Memories</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Architects+Daughter&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0d0d0d;
+            font-family: 'Architects Daughter', cursive;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 60px 20px;
+            margin: 0;
+            color: #222;
+        }
+
+        .comic-container {
+            max-width: 850px;
+            width: 100%;
+        }
+
+        .title {
+            font-family: 'Bangers', cursive;
+            font-size: 4rem;
+            color: #fff;
+            text-align: center;
+            letter-spacing: 6px;
+            margin-bottom: 60px;
+            text-shadow: 8px 8px #3498db;
+        }
+
+        .panel {
+            background: #fff;
+            border: 6px solid #000;
+            margin-bottom: 60px;
+            padding: 35px;
+            position: relative;
+            box-shadow: 20px 20px 0px #3498db;
+        }
+
+        .panel:nth-child(even) {
+            box-shadow: 20px 20px 0px #e74c3c;
+        }
+
+        .narration {
+            background: #f9f9f9;
+            border: 3px solid #000;
+            padding: 20px;
+            font-size: 1.15rem;
+            margin-bottom: 25px;
+            line-height: 1.9;
+            font-style: italic;
+            box-shadow: 5px 5px 0px #000;
+        }
+
+        .speech-bubble {
+            border: 4px solid #000;
+            border-radius: 25px;
+            padding: 25px;
+            background: #fff;
+            font-size: 1.3rem;
+            line-height: 1.7;
+            position: relative;
+            font-weight: bold;
+        }
+
+        .speech-bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -25px;
+            left: 50px;
+            border-width: 25px 25px 0;
+            border-style: solid;
+            border-color: #000 transparent;
+        }
+
+        .highlight {
+            color: #e74c3c;
+            text-transform: uppercase;
+            font-weight: 900;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .title { font-size: 2.5rem; }
+            .panel { padding: 20px; }
+            .narration { font-size: 1rem; }
+            .speech-bubble { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="title">A LONG WAY HOME</h1>
+
+    <div class="comic-container">
+        
+        <div class="panel">
+            <div class="narration">
+                Kalau diingat-ingat lagi, semua ini rasanya gila. Kita bermula dari orang asing yang nggak sengaja bertemu, lalu terjebak dalam lingkaran waktu yang sama setiap hari. Ribuan jam kita habiskan cuma buat hal-hal nggak berguna, dari mulai ketawa nggak jelas di sudut jalan, berbagi rahasia yang bahkan kita nggak berani bilang ke orang lain, sampai momen-momen sunyi di mana kita cuma saling paham tanpa perlu bicara sepatah kata pun. Kebersamaan kita itu bukan cuma sekadar absen tiap hari, tapi tentang bagaimana kita membangun rumah dalam bentuk pertemanan.
+            </div>
+            <div class="speech-bubble">
+                "Dulu kita selalu ngerasa kalau <span class="highlight">hari esok itu masih banyak</span>. Kita terlalu sibuk bikin kenangan sampai kita lupa kalau waktu itu terus berjalan menjauh. Sekarang lihat, semua kebiasaan yang biasanya kita lakuin bareng, dalam hitungan jam bakal jadi sejarah yang cuma bisa kita ceritain ke orang lain nanti."
+            </div>
+        </div>
+
+        <div class="panel">
+            <div class="narration">
+                Kita pernah ada di titik terendah, saat dunia rasanya nggak adil dan kita pengen menyerah. Tapi lo selalu ada di sana, narik gue keluar dari lubang itu, atau setidaknya nemenin gue duduk di sana sampai keadaan mendingan. Nggak ada yang bisa gantiin gimana rasanya punya temen segila lo, yang tahu kapan gue lagi pura-pura bahagia dan kapan gue beneran butuh bantuan. Semua konflik kecil, semua ejekan, dan semua dukungan tanpa syarat itu yang bikin kita sekuat ini. Perpisahan ini bukan cuma soal jarak, tapi soal kehilangan bagian dari diri gue yang selama ini ada di lo.
+            </div>
+            <div class="speech-bubble">
+                "Makasih ya udah jadi <span class="highlight">saksi hidup paling sabar</span> buat semua sifat buruk dan egois gue. Gue nggak tahu bakal gimana jadinya gue hari ini kalau nggak ada lo yang selalu siap buat diajak seru-seruan sekaligus diajak mikir keras tentang hidup. Lo itu kado paling keren yang pernah semesta kasih ke gue!"
+            </div>
+        </div>
+
+        <div class="panel">
+            <div class="narration">
+                Sekarang, pintu besar itu sudah ada di depan mata. Kita harus melangkah keluar, ke arah yang berlawanan, menuju mimpi-mimpi yang selama ini sering kita bicarakan sambil ngopi. Dunia luar sana mungkin bakal terasa asing tanpa ada suara lo yang berisik, dan mungkin akan ada hari-hari di mana kita merasa lelah. Tapi inget satu hal: lo punya gue, dan gue punya lo, meskipun jaraknya ribuan kilometer. Jangan pernah ragu buat melangkah, jangan pernah takut buat gagal, karena gue bakal jadi orang pertama yang nungguin kabar sukses lo dengan rasa bangga yang luar biasa.
+            </div>
+            <div class="speech-bubble">
+                "Sana pergi, <span class="highlight">taklukin dunia</span> sesuai rencana kita dulu! Jangan pernah biarin orang lain bilang lo nggak bisa, karena gue tahu persis seberapa hebat lo sebenernya. Kita pisah cuma buat sementara, biar nanti pas kita ketemu lagi, kita punya stok cerita yang jauh lebih luar biasa buat kita banggain bareng-bareng. Good luck, My Brother/Sister!"
+            </div>
+        </div>
+
+    </div>
+
+    <p style="color: #444; margin-bottom: 50px;">- This is not a goodbye, it's a 'see you later' -</p>
+
+</body>
+</html>
